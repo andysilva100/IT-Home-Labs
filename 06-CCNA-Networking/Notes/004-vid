@@ -1,0 +1,46 @@
+UTP and Fiber Optic cables
+
+RJ-45 (RJ= Registered Jack)- ethernet cable
+
+Ethernet is a collection of network protocols/standards
+
+0 and 1 are bits
+
+8 bits are bytes
+
+Speed
+
+1 kilobit (Kb) = 1k bits
+1 megabit (Mb) = 1 million bits
+1 gigabit (Gb) = 1 billion bits
+1 terabit (Tb) = 1 trillion bits
+
+Ethernet Standards
+
+Defined in the IEEE 802.3 standard in in 1983
+IEEE= Institute of Electrical and Electronics Engineers
+
+UTP Cables-Copper
+Unshielded Twisted Pair
+Unshielded= wire has no metallic shield, makes it vulnerable to electrical interference 
+Twisted= paired together in a twisted matter, protects against EMI (Electromagnetic Interference)
+
+
+10Base-T and 100Base-T use 2 pairs (4 wires)
+1000Base-T and 10GBase-T use 4 pairs (8 wires)
+
+Full-Duplex transmission means both devices send and receive data at the same time and no collision happens because they use separate wires.
+
+A straight-through cable connects pin 1 to pin 1 and pin 2 to ping 2
+A crossover cable can make it to connect pin 1 to pin 3 and pin 2 to pin 6 when dealing with same devices like connecting a router to a router or a switch to a switch.
+
+Auto MDI-X
+This can fix the issue with utp cables mentioned above and make it so that devices can detect what you are trying to do send/receive data and not have to use crossover cable.
+
+1000BASE-T and 10GBASE-T is Bidirectional which means each pair isn't dedicated specifically to transmit or receive data.
+
+Fiber-Optic Connections
+
+SFP Transceiver
+(Small Form-Factor Pluggable)
+They send light over glass fivers
