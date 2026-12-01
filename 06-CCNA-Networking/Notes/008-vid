@@ -1,0 +1,33 @@
+CLI-Command line interface: the interface you use to configure Cisco devices
+
+GUI-Graphical User Interface
+
+Router> = user EXEC mode
+Router# = privilege EXEC mode
+Router(config)# = global configuration mode
+
+"enable" command to enter privilege executive mode
+"configure terminal" to enter global configuration mode
+"enable password "set password"" to protect privileged executive mode with a password 
+"exit" to return to privileged executive mode
+"exit" again to return to user executive mode
+
+type "enable" again and it will ask for a password which will be hidden as typed for protection which will then bring you back to privileged executive mode.
+ 
+Running config/startup config
+
+There are two separate configuration files kept on the device at once.
+
+Running config= the current, active configuration file on the device. As you enter commands in the CLI, you edit the active configuration.
+
+Startup config= the configuration file that will be loaded upon restart of the device.
+
+When changing the configuration with "write", "write memory", or "copy running-config startup-config" and then checking the configuration with "show startup-config" one needs to be careful because it displays the password and this becomes a security risk.
+
+You can fix this with the service password encryption command in global configuration mode.
+
+Using "service password-encryption" command it masks the password with a series of letters and numbers, this still displays the number "7" before the masked numbers which can be cracked.
+
+The more secure method is to enable the secret command using "enable secret Cisco". By doing this it shows a "5" instead of a "7" which 5=MD5 encryption. If both enable secret and enable password are done, enable password will be ignored.
+
+By typing "no" in front of the "service password-encryption" command future passwords won't be encrypted so "no service password-encryption", but passwords already encrypted will stay the same.
